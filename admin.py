@@ -1,208 +1,91 @@
-"""Administration UI sandbox for disposable, session-local records."""
+"""Role-gated timetable maintenance with whole-dataset validation."""
 
-import csv
-from datetime import time
-from io import StringIO
-from math import isfinite
+from database.db import connect
+from database.importer import FIELDS, KEYS, import_bundle, insert_rows, normalize_row, row_key, snapshot, validate_dataset
 
-from nicegui import ui
-
-from .components import MUTED, action, empty_state, heading, notice, primary_button, surface_card
-from .demo_data import DEMO_STATIONS, TRAINS
-
-SCHEMAS = {
-    "Stations": ("code", "name"),
-    "Trains": ("number", "name"),
-    "Schedules": ("id", "train", "source", "destination", "departure", "arrival"),
-    "Fares": ("id", "train", "class", "estimated_fare"),
-}
+MUTABLE_TABLES = ("stations", "trains", "fares")
 
 
-def initial_tables() -> dict[str, list[dict[str, str]]]:
-    return {
-        "Stations": [dict(code=code, name=name) for code, name in DEMO_STATIONS.items()],
-        "Trains": [dict(number=leg.number, name=leg.name) for leg in TRAINS],
-        "Schedules": [
-            dict(id=f"S-{index}", train=leg.number, source=leg.source, destination=leg.destination,
-                 departure=leg.departure.strftime("%H:%M"), arrival=leg.arrival.strftime("%H:%M"))
-            for index, leg in enumerate(TRAINS, 1)
-        ],
-        "Fares": [
-            {"id": f"F-{index}", "train": leg.number, "class": "Demo class", "estimated_fare": str(leg.fare)}
-            for index, leg in enumerate(TRAINS, 1) if leg.fare is not None
-        ],
-    }
+def require_admin(actor) -> None:
+    if actor.role != "admin":
+        raise PermissionError("Administrator access required.")
 
 
-def validate_row(dataset, row, existing, tables) -> str | None:
-    if any(not row[field] for field in SCHEMAS[dataset]):
-        return "Complete every field."
-    key = SCHEMAS[dataset][0]
-    if any(item[key].casefold() == row[key].casefold() for item in existing):
-        return f"The {key} must be unique."
-    if dataset in ("Schedules", "Fares") and row["train"] not in {item["number"] for item in tables["Trains"]}:
-        return "Use a train number listed in this demo administration session."
-    if dataset == "Schedules":
-        stations = {item["code"] for item in tables["Stations"]}
-        if row["source"] not in stations or row["destination"] not in stations or row["source"] == row["destination"]:
-            return "Use two different station codes listed in this session."
-        try:
-            time.fromisoformat(row["departure"])
-            time.fromisoformat(row["arrival"])
-        except ValueError:
-            return "Enter valid departure and arrival times such as 07:30."
-    if dataset == "Fares":
-        try:
-            amount = float(row["estimated_fare"])
-        except ValueError:
-            return "Enter a numeric estimated fare."
-        if not isfinite(amount) or amount <= 0:
-            return "Estimated fare must be greater than zero."
-    return None
+def logs(path, actor):
+    require_admin(actor)
+    with connect(path) as connection:
+        return [dict(row) for row in connection.execute("SELECT * FROM import_logs ORDER BY id DESC LIMIT 100")]
 
 
-def parse_import(dataset, content, tables) -> list[dict[str, str]]:
-    if len(content) > 100_000:
-        raise ValueError("Use a smaller CSV preview of at most 100,000 characters.")
-    reader = csv.DictReader(StringIO(content.strip()), strict=True)
-    if reader.fieldnames != list(SCHEMAS[dataset]):
-        raise ValueError("Use the exact header shown in the import dialog.")
-    proposed = []
-    for line, record in enumerate(reader, 2):
-        if None in record:
-            raise ValueError(f"Row {line} has extra columns.")
-        row = {field: (value or "").strip() for field, value in record.items()}
-        error = validate_row(dataset, row, tables[dataset] + proposed, tables)
-        if error:
-            raise ValueError(f"Row {line}. {error}")
-        proposed.append(row)
-    if not proposed:
-        raise ValueError("Add at least one CSV data row.")
-    return proposed
+def records(path, actor, table):
+    require_admin(actor)
+    if table not in FIELDS:
+        raise ValueError("Unknown railway table.")
+    with connect(path) as connection:
+        return [dict(row) for row in connection.execute(
+            f"SELECT {', '.join(FIELDS[table])} FROM {table} ORDER BY {', '.join(KEYS[table])} LIMIT 500"
+        )]
 
 
-def admin_preview(state) -> None:
-    heading("Admin Preview", level=1)
-    notice("Demonstration workspace. Administrator authentication and permissions are pending. Changes affect only disposable sample records in this session.")
-    if not state.admin_tables:
-        state.admin_tables = initial_tables()
-    tables = state.admin_tables
-    with surface_card():
-        heading("Railway dataset management")
-        with ui.element("div").classes("grid gap-3 sm:grid-cols-2"):
-            dataset = ui.select(list(SCHEMAS), value="Stations", label="Manage dataset").props("outlined")
-            query = ui.input("Search records").props("outlined clearable")
+def import_csv(path, actor, contents):
+    require_admin(actor)
+    return import_bundle(contents, path=path, source="admin CSV bundle", actor_id=actor.id)
 
-    def editor(original=None) -> None:
-        selected = dataset.value
-        with ui.dialog() as dialog, surface_card().classes("max-w-xl"):
-            heading(("Edit" if original else "Add") + " sample record")
-            inputs = {
-                field: ui.input(field.replace("_", " ").capitalize(), value=original[field] if original else "").props("outlined")
-                for field in SCHEMAS[selected]
-            }
-            if original:
-                inputs[SCHEMAS[selected][0]].disable()
-            status = ui.label().props("role=status")
 
-            def save() -> None:
-                row = {field: element.value.strip() for field, element in inputs.items()}
-                error = validate_row(selected, row, [item for item in tables[selected] if item is not original], tables)
-                if error:
-                    status.set_text(error)
-                    return
-                if original is None:
-                    tables[selected].append(row)
-                else:
-                    original.update(row)
-                dialog.close()
-                records.refresh()
-                ui.notify("Sample record saved in this session.", type="positive")
+def change_record(path, actor, table, values, operation: str) -> bool:
+    require_admin(actor)
+    if table not in MUTABLE_TABLES:
+        raise ValueError("Use stations, trains, or fares. Edit stops and weekdays with the schedule endpoint.")
+    # Delete requests supply the same identifying fields. Remaining fields are ignored for deletion.
+    fields = FIELDS[table]
+    keys = KEYS[table]
+    normalized = normalize_row(table, values)
+    where = " AND ".join(f"{key}=?" for key in keys)
+    key_values = row_key(table, normalized)
+    with connect(path, write=True) as connection:
+        present = connection.execute(f"SELECT 1 FROM {table} WHERE {where}", key_values).fetchone()
+        if operation == "delete":
+            if not present:
+                return False
+            connection.execute(f"DELETE FROM {table} WHERE {where}", key_values)
+        elif operation == "insert":
+            if present:
+                raise ValueError("A record with this key already exists.")
+            insert_rows(connection, table, [normalized])
+        else:
+            if not present:
+                return False
+            updated = [field for field in fields if field not in keys]
+            setters = ", ".join(f"{field}=?" for field in updated)
+            if table in ("stations", "trains"):
+                setters += ", updated_at=CURRENT_TIMESTAMP"
+            connection.execute(f"UPDATE {table} SET {setters} WHERE {where}",
+                               (*[normalized[field] for field in updated], *key_values))
+        errors = validate_dataset(snapshot(connection))
+        if errors:
+            raise ValueError(errors[0])
+    return True
 
-            with ui.row().classes("gap-2"):
-                primary_button("Save sample record", on_click=save)
-                action("Cancel", dialog.close)
-        dialog.open()
 
-    def confirm_remove(row) -> None:
-        selected = dataset.value
-        with ui.dialog() as dialog, surface_card().classes("max-w-md"):
-            heading("Delete sample record?")
-            ui.label("This removes the selected record from this session’s demo dataset.")
-            status = ui.label().props("role=status")
-
-            def remove() -> None:
-                key = row[SCHEMAS[selected][0]]
-                if selected == "Stations" and any(key in (item["source"], item["destination"]) for item in tables["Schedules"]):
-                    status.set_text("Remove the associated sample schedules first.")
-                    return
-                if selected == "Trains" and any(item["train"] == key for group in ("Schedules", "Fares") for item in tables[group]):
-                    status.set_text("Remove the associated sample schedules and fares first.")
-                    return
-                tables[selected].remove(row)
-                dialog.close()
-                records.refresh()
-                ui.notify("Sample record removed.", type="positive")
-
-            with ui.row().classes("gap-2"):
-                primary_button("Delete sample record", on_click=remove)
-                action("Cancel", dialog.close)
-        dialog.open()
-
-    def import_dialog() -> None:
-        selected = dataset.value
-        with ui.dialog() as dialog, surface_card().classes("max-w-xl"):
-            heading(f"Import sample {selected.lower()} CSV")
-            ui.label("Paste CSV content. Use the following header in order.").classes(f"text-sm {MUTED}")
-            ui.label(",".join(SCHEMAS[selected])).classes("break-all font-mono text-sm")
-            content = ui.textarea("CSV content").props("outlined").classes("w-full")
-            status = ui.label().props("role=status")
-
-            def stage() -> None:
-                try:
-                    proposed = parse_import(selected, content.value, tables)
-                except (ValueError, csv.Error) as error:
-                    status.set_text(str(error))
-                    return
-                tables[selected].extend(proposed)
-                dialog.close()
-                records.refresh()
-                ui.notify(f"Added {len(proposed)} sample records to this session.", type="positive")
-
-            with ui.row().classes("gap-2"):
-                primary_button("Validate and add sample rows", on_click=stage)
-                action("Cancel", dialog.close)
-        dialog.open()
-
-    with ui.row().classes("gap-2"):
-        primary_button("Add sample record", on_click=editor)
-        action("Import demo CSV", import_dialog)
-
-    @ui.refreshable
-    def records() -> None:
-        selected = dataset.value
-        columns = SCHEMAS[selected]
-        term = (query.value or "").strip().lower()
-        rows = [row for row in tables[selected] if any(term in value.lower() for value in row.values())]
-        if not rows:
-            empty_state("No matching records", "Clear your search or add a sample record.")
-            return
-        with surface_card().classes("overflow-hidden"):
-            table = ui.table(columns=[{"name": field, "label": field.replace("_", " ").title(), "field": field}
-                                      for field in columns], rows=rows, row_key=columns[0],
-                             selection="single", pagination=8).classes("w-full min-w-0")
-            with ui.row().classes("gap-2"):
-                edit = action("Edit selected", lambda: editor(table.selected[0]))
-                delete = action("Delete selected", lambda: confirm_remove(table.selected[0]))
-            edit.disable()
-            delete.disable()
-
-            def update_actions() -> None:
-                edit.set_enabled(bool(table.selected))
-                delete.set_enabled(bool(table.selected))
-
-            table.on_select(update_actions)
-
-    dataset.on_value_change(lambda: records.refresh())
-    query.on_value_change(lambda: records.refresh())
-    records()
+def set_schedule(path, actor, train_code, stops, weekdays) -> None:
+    require_admin(actor)
+    code = train_code.strip().upper()
+    if len(stops) < 2 or not weekdays:
+        raise ValueError("Supply at least two stops and one operating weekday.")
+    stop_rows = [normalize_row("train_stops", {**row, "train_code": code}) for row in stops]
+    day_rows = [normalize_row("service_days", {"train_code": code, "weekday": day}) for day in weekdays]
+    if len({row["weekday"] for row in day_rows}) != len(day_rows):
+        raise ValueError("Operating weekdays must be distinct.")
+    with connect(path, write=True) as connection:
+        if not connection.execute("SELECT 1 FROM trains WHERE code=?", (code,)).fetchone():
+            raise LookupError("Train does not exist.")
+        data = snapshot(connection)
+        data["train_stops"] = [row for row in data["train_stops"] if row["train_code"] != code] + stop_rows
+        data["service_days"] = [row for row in data["service_days"] if row["train_code"] != code] + day_rows
+        errors = validate_dataset(data)
+        if errors:
+            raise ValueError(errors[0])
+        connection.execute("DELETE FROM train_stops WHERE train_code=?", (code,))
+        connection.execute("DELETE FROM service_days WHERE train_code=?", (code,))
+        insert_rows(connection, "train_stops", stop_rows)
+        insert_rows(connection, "service_days", day_rows)
