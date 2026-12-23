@@ -1,1 +1,1 @@
-"""Backend models, services, and local API."""
+"""Reproducible evaluation for the synthetic timetable."""

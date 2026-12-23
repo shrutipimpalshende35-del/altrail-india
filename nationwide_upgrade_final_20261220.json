@@ -1,0 +1,3264 @@
+{
+  "database": "data\\nationwide_sources\\staged_timetable_v6_verified.db",
+  "sample_start": "2026-12-21",
+  "cases": [
+    {
+      "region": "Maharashtra",
+      "source": "PUNE",
+      "destination": "CSMT",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 19,
+      "train_numbers": [
+        "11008",
+        "11010",
+        "11012",
+        "11020",
+        "11024",
+        "11030",
+        "11042",
+        "12116",
+        "12124",
+        "12126",
+        "12128",
+        "12528",
+        "12702",
+        "16352",
+        "16382",
+        "16530",
+        "17032",
+        "51030",
+        "51034"
+      ],
+      "seconds": 0.008,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12128",
+          "train_name": "Pune-MumbaiCST Intercity Express",
+          "service_date": "2026-12-21",
+          "source": "PUNE",
+          "destination": "CSMT",
+          "departure": "2026-12-21T17:55:00+05:30",
+          "arrival": "2026-12-21T21:00:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "PUNE JN",
+          "destination_name": "MUMBAI CST",
+          "intermediate_stations": [
+            {
+              "code": "LNL",
+              "name": "LONAVALA"
+            },
+            {
+              "code": "TNA",
+              "name": "THANE"
+            },
+            {
+              "code": "DR",
+              "name": "MUMBAI DADAR CENTRAL"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Maharashtra",
+      "source": "AMDI",
+      "destination": "DKU",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "58809"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "58809",
+          "train_name": "Ramtek itwari Passenger",
+          "service_date": "2026-12-21",
+          "source": "AMDI",
+          "destination": "DKU",
+          "departure": "2026-12-21T07:40:00+05:30",
+          "arrival": "2026-12-21T07:45:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Amdi Halt",
+          "destination_name": "Dumri Khurd",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Gujarat",
+      "source": "ADI",
+      "destination": "BRC",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 47,
+      "train_numbers": [
+        "04727",
+        "06502",
+        "09002",
+        "09221",
+        "09405",
+        "09562",
+        "11095",
+        "11453",
+        "11465",
+        "12010",
+        "12215",
+        "12479",
+        "12655",
+        "12844",
+        "12902",
+        "12917",
+        "12934",
+        "12972",
+        "12990",
+        "12998",
+        "14707",
+        "15046",
+        "16126",
+        "16337",
+        "16501",
+        "16531",
+        "17017",
+        "17038",
+        "17203",
+        "18402",
+        "19006",
+        "19012",
+        "19018",
+        "19060",
+        "19066",
+        "19116",
+        "19130",
+        "19132",
+        "19144",
+        "19167",
+        "19309",
+        "19569",
+        "19708",
+        "29060",
+        "59050",
+        "59230",
+        "59460"
+      ],
+      "seconds": 0.017,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12215",
+          "train_name": "Delhi Sarai Rohilla-Mumbai BandraT Garib Rath",
+          "service_date": "2026-12-20",
+          "source": "ADI",
+          "destination": "BRC",
+          "departure": "2026-12-21T01:30:00+05:30",
+          "arrival": "2026-12-21T03:04:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "AHMEDABAD JN",
+          "destination_name": "VADODARA JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Gujarat",
+      "source": "BHY",
+      "destination": "UA",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "59297"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "59297",
+          "train_name": "Porbandar Veraval Passenger",
+          "service_date": "2026-12-21",
+          "source": "BHY",
+          "destination": "UA",
+          "departure": "2026-12-21T07:24:00+05:30",
+          "arrival": "2026-12-21T07:37:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BHAYAVADAR",
+          "destination_name": "UPLETA",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Rajasthan",
+      "source": "JU",
+      "destination": "JP",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 8,
+      "train_numbers": [
+        "12308",
+        "12462",
+        "12466",
+        "14660",
+        "14662",
+        "14854",
+        "18474",
+        "54812"
+      ],
+      "seconds": 0.006,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12466",
+          "train_name": "Jodhpur-Indore Ranthambhore Intercity Express",
+          "service_date": "2026-12-21",
+          "source": "JU",
+          "destination": "JP",
+          "departure": "2026-12-21T05:55:00+05:30",
+          "arrival": "2026-12-21T10:45:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "JODHPUR JN",
+          "destination_name": "JAIPUR",
+          "intermediate_stations": [
+            {
+              "code": "RKB",
+              "name": "RAIKA BAGH"
+            },
+            {
+              "code": "GOTN",
+              "name": "GOTAN"
+            },
+            {
+              "code": "MTD",
+              "name": "MERTA ROAD JN"
+            },
+            {
+              "code": "DNA",
+              "name": "DEGANA JN"
+            },
+            {
+              "code": "MKN",
+              "name": "MAKRANA JN"
+            },
+            {
+              "code": "NAC",
+              "name": "NAWA CITY"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Rajasthan",
+      "source": "AMPR",
+      "destination": "RMH",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "54701"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "54701",
+          "train_name": "Bhatinda Lalgarh Passenger",
+          "service_date": "2026-12-21",
+          "source": "AMPR",
+          "destination": "RMH",
+          "departure": "2026-12-21T13:58:00+05:30",
+          "arrival": "2026-12-21T14:08:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "AMARPURA RATHAN",
+          "destination_name": "RANGMAHAL",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Delhi",
+      "source": "NDLS",
+      "destination": "CNB",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 25,
+      "train_numbers": [
+        "12004",
+        "12034",
+        "12302",
+        "12306",
+        "12310",
+        "12314",
+        "12350",
+        "12382",
+        "12398",
+        "12402",
+        "12418",
+        "12420",
+        "12424",
+        "12452",
+        "12454",
+        "12554",
+        "12556",
+        "12560",
+        "12562",
+        "12566",
+        "12802",
+        "12816",
+        "12878",
+        "22812",
+        "22824"
+      ],
+      "seconds": 0.02,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12424",
+          "train_name": "NEW DELHI - DIBRUGARH TOWN Rajdhani Exp",
+          "service_date": "2026-12-21",
+          "source": "NDLS",
+          "destination": "CNB",
+          "departure": "2026-12-21T14:00:00+05:30",
+          "arrival": "2026-12-21T18:34:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "NEW DELHI",
+          "destination_name": "KANPUR CENTRAL",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Delhi",
+      "source": "DAZ",
+      "destination": "ANDI",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 2,
+      "train_numbers": [
+        "54303",
+        "64001"
+      ],
+      "seconds": 0.002,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "54303",
+          "train_name": "Delhi Kalka Passenger",
+          "service_date": "2026-12-21",
+          "source": "DAZ",
+          "destination": "ANDI",
+          "departure": "2026-12-21T15:53:00+05:30",
+          "arrival": "2026-12-21T15:57:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "DELHI AZADPUR",
+          "destination_name": "ADARSH NAGAR DELHI",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Punjab",
+      "source": "ASR",
+      "destination": "LDH",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 22,
+      "train_numbers": [
+        "11058",
+        "12014",
+        "12030",
+        "12032",
+        "12054",
+        "12204",
+        "12358",
+        "12460",
+        "12498",
+        "12716",
+        "12926",
+        "13006",
+        "13050",
+        "14632",
+        "14650",
+        "15212",
+        "15708",
+        "18102",
+        "18508",
+        "19772",
+        "19782",
+        "54602"
+      ],
+      "seconds": 0.006,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12204",
+          "train_name": "Amritsar Saharsa Garib Rath",
+          "service_date": "2026-12-21",
+          "source": "ASR",
+          "destination": "LDH",
+          "departure": "2026-12-21T04:40:00+05:30",
+          "arrival": "2026-12-21T06:38:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "AMRITSAR JN",
+          "destination_name": "LUDHIANA JN",
+          "intermediate_stations": [
+            {
+              "code": "BEAS",
+              "name": "BEAS"
+            },
+            {
+              "code": "JUC",
+              "name": "JALANDHAR CITY"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Punjab",
+      "source": "BWF",
+      "destination": "MXH",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "54644"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "54644",
+          "train_name": "FIROZPUR CANT - JALANDHAR CITY PASSENGER",
+          "service_date": "2026-12-21",
+          "source": "BWF",
+          "destination": "MXH",
+          "departure": "2026-12-21T07:09:00+05:30",
+          "arrival": "2026-12-21T07:18:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BUTEWALA",
+          "destination_name": "MAKHU",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Jammu And Kashmir",
+      "source": "JAT",
+      "destination": "PTK",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 4,
+      "train_numbers": [
+        "14034",
+        "18102",
+        "19224",
+        "19226"
+      ],
+      "seconds": 0.004,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "18102",
+          "train_name": "Jammu-Rourkela Express",
+          "service_date": "2026-12-21",
+          "source": "JAT",
+          "destination": "PTK",
+          "departure": "2026-12-21T14:30:00+05:30",
+          "arrival": "2026-12-21T16:25:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "JAMMU TAWI",
+          "destination_name": "PATHANKOT",
+          "intermediate_stations": [
+            {
+              "code": "SMBX",
+              "name": "SAMBA"
+            },
+            {
+              "code": "HRNR",
+              "name": "HIRA NAGAR"
+            },
+            {
+              "code": "KTHU",
+              "name": "KATHUA"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Jammu And Kashmir",
+      "source": "BDHY",
+      "destination": "CKDL",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "19223"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "19223",
+          "train_name": "AHMEDABAD - JAMMU TAWI Exp",
+          "service_date": "2026-12-20",
+          "source": "BDHY",
+          "destination": "CKDL",
+          "departure": "2026-12-21T17:22:00+05:30",
+          "arrival": "2026-12-21T17:38:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BUDHI",
+          "destination_name": "CHAKDAYALA",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Uttar Pradesh",
+      "source": "CNB",
+      "destination": "LKO",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 18,
+      "train_numbers": [
+        "11109",
+        "11124",
+        "12004",
+        "12143",
+        "12173",
+        "12193",
+        "12420",
+        "12556",
+        "12566",
+        "13238",
+        "13414",
+        "13484",
+        "14124",
+        "14864",
+        "15708",
+        "19165",
+        "19709",
+        "51813"
+      ],
+      "seconds": 0.015,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12004",
+          "train_name": "NewDelh-Lucknowi Swarn Shatabdi Express",
+          "service_date": "2026-12-21",
+          "source": "CNB",
+          "destination": "LKO",
+          "departure": "2026-12-21T11:25:00+05:30",
+          "arrival": "2026-12-21T12:30:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "KANPUR CENTRAL",
+          "destination_name": "LUCKNOW",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Uttar Pradesh",
+      "source": "AAP",
+      "destination": "RURA",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "51810"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "51810",
+          "train_name": "Tundla Kanpur Passenger",
+          "service_date": "2026-12-21",
+          "source": "AAP",
+          "destination": "RURA",
+          "departure": "2026-12-21T11:49:00+05:30",
+          "arrival": "2026-12-21T12:14:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "AMBIAPUR",
+          "destination_name": "RURA",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bihar",
+      "source": "PNBE",
+      "destination": "GAYA",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 14,
+      "train_numbers": [
+        "12365",
+        "13243",
+        "13330",
+        "18623",
+        "18625",
+        "53653",
+        "63241",
+        "63243",
+        "63245",
+        "63247",
+        "63249",
+        "63251",
+        "63253",
+        "63255"
+      ],
+      "seconds": 0.007,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12365",
+          "train_name": "Patna-Ranchi Jan Shatabdi Express",
+          "service_date": "2026-12-21",
+          "source": "PNBE",
+          "destination": "GAYA",
+          "departure": "2026-12-21T06:15:00+05:30",
+          "arrival": "2026-12-21T08:15:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "PATNA JN",
+          "destination_name": "GAYA JN",
+          "intermediate_stations": [
+            {
+              "code": "JHD",
+              "name": "Jehanabad"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bihar",
+      "source": "ASJP",
+      "destination": "BYN",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "53207"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "53207",
+          "train_name": "Islampur Buxar Passenger",
+          "service_date": "2026-12-21",
+          "source": "ASJP",
+          "destination": "BYN",
+          "departure": "2026-12-21T21:36:00+05:30",
+          "arrival": "2026-12-21T21:41:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "AMAR SAHEED JAGDEV P HALT",
+          "destination_name": "BANAHI",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "West Bengal",
+      "source": "HWH",
+      "destination": "BWN",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 36,
+      "train_numbers": [
+        "11448",
+        "12303",
+        "12311",
+        "12321",
+        "12333",
+        "12337",
+        "12341",
+        "12345",
+        "12347",
+        "12351",
+        "12383",
+        "13005",
+        "13007",
+        "13009",
+        "13011",
+        "13015",
+        "13017",
+        "13019",
+        "13021",
+        "13023",
+        "13027",
+        "13039",
+        "13049",
+        "13051",
+        "13053",
+        "13071",
+        "13317",
+        "18627",
+        "37855",
+        "37857",
+        "53041",
+        "53043",
+        "53045",
+        "53047",
+        "53049",
+        "63501"
+      ],
+      "seconds": 0.017,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12303",
+          "train_name": "Poorva Express",
+          "service_date": "2026-12-21",
+          "source": "HWH",
+          "destination": "BWN",
+          "departure": "2026-12-21T08:10:00+05:30",
+          "arrival": "2026-12-21T09:15:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "HOWRAH JN",
+          "destination_name": "BARDDHAMAN JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "region": "West Bengal",
+      "source": "ABW",
+      "destination": "NGTG",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "55794"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "55794",
+          "train_name": "Bamanhat New Jalpaiguri Passenger",
+          "service_date": "2026-12-21",
+          "source": "ABW",
+          "destination": "NGTG",
+          "departure": "2026-12-21T09:48:00+05:30",
+          "arrival": "2026-12-21T09:58:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Abutara Halt",
+          "destination_name": "New Gitaldaha",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Assam",
+      "source": "GHY",
+      "destination": "DBRG",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 4,
+      "train_numbers": [
+        "12236",
+        "14056",
+        "15927",
+        "15959"
+      ],
+      "seconds": 0.007,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12236",
+          "train_name": "NEW DELHI - DIBRUGARH Rajdhani Exp",
+          "service_date": "2026-12-20",
+          "source": "GHY",
+          "destination": "DBRG",
+          "departure": "2026-12-21T19:20:00+05:30",
+          "arrival": "2026-12-22T05:45:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "GUWAHATI",
+          "destination_name": "DIBRUGARH",
+          "intermediate_stations": [
+            {
+              "code": "LMG",
+              "name": "LUMDING JN"
+            },
+            {
+              "code": "DPU",
+              "name": "DIPHU"
+            },
+            {
+              "code": "DMV",
+              "name": "DIMAPUR"
+            },
+            {
+              "code": "MXN",
+              "name": "MARIANI JN"
+            },
+            {
+              "code": "SLGR",
+              "name": "SIMALUGURI JN"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Assam",
+      "source": "BHGN",
+      "destination": "JMI",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "55901"
+      ],
+      "seconds": 0.002,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "55901",
+          "train_name": "Lumding Tinsukia Passenger",
+          "service_date": "2026-12-21",
+          "source": "BHGN",
+          "destination": "JMI",
+          "departure": "2026-12-21T10:25:00+05:30",
+          "arrival": "2026-12-21T10:41:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BHILGAON",
+          "destination_name": "JAMGURI",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Odisha",
+      "source": "BBS",
+      "destination": "CTC",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 35,
+      "train_numbers": [
+        "08004",
+        "08056",
+        "12074",
+        "12580",
+        "12704",
+        "12801",
+        "12815",
+        "12822",
+        "12832",
+        "12838",
+        "12840",
+        "12842",
+        "12864",
+        "12880",
+        "12882",
+        "12892",
+        "16309",
+        "16323",
+        "18048",
+        "18410",
+        "18414",
+        "18416",
+        "18418",
+        "18425",
+        "18449",
+        "18452",
+        "18473",
+        "18477",
+        "18646",
+        "22811",
+        "22823",
+        "58132",
+        "58414",
+        "58416",
+        "58434"
+      ],
+      "seconds": 0.025,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "08004",
+          "train_name": "Mysore - Howrah Special",
+          "service_date": "2026-12-20",
+          "source": "BBS",
+          "destination": "CTC",
+          "departure": "2026-12-21T07:45:00+05:30",
+          "arrival": "2026-12-21T08:10:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BHUBANESWAR",
+          "destination_name": "CUTTACK",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Odisha",
+      "source": "BDO",
+      "destination": "OND",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "58101"
+      ],
+      "seconds": 0.003,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "58101",
+          "train_name": "Tatanagar Badampahar Passenger",
+          "service_date": "2026-12-21",
+          "source": "BDO",
+          "destination": "OND",
+          "departure": "2026-12-21T07:47:00+05:30",
+          "arrival": "2026-12-21T09:25:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Bahalda Road",
+          "destination_name": "Aunlajori Junction",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Madhya Pradesh",
+      "source": "BPL",
+      "destination": "ET",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 38,
+      "train_numbers": [
+        "01102",
+        "04012",
+        "07105",
+        "09715",
+        "09736",
+        "11016",
+        "11058",
+        "11070",
+        "11072",
+        "11078",
+        "11272",
+        "11463",
+        "11471",
+        "12138",
+        "12191",
+        "12406",
+        "12533",
+        "12541",
+        "12616",
+        "12618",
+        "12622",
+        "12626",
+        "12628",
+        "12642",
+        "12716",
+        "12722",
+        "12780",
+        "12782",
+        "12808",
+        "12854",
+        "15101",
+        "16032",
+        "16325",
+        "16688",
+        "18474",
+        "22404",
+        "51828",
+        "59385"
+      ],
+      "seconds": 0.033,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12716",
+          "train_name": "Sachkhand SF Express",
+          "service_date": "2026-12-20",
+          "source": "BPL",
+          "destination": "ET",
+          "departure": "2026-12-21T00:20:00+05:30",
+          "arrival": "2026-12-21T01:50:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BHOPAL JN",
+          "destination_name": "ITARSI JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Madhya Pradesh",
+      "source": "BDHT",
+      "destination": "LDE",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "58832"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "58832",
+          "train_name": "Chhindwara Ramakona Nagpur Passenger",
+          "service_date": "2026-12-21",
+          "source": "BDHT",
+          "destination": "LDE",
+          "departure": "2026-12-21T08:25:00+05:30",
+          "arrival": "2026-12-21T08:38:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Bardi Halt",
+          "destination_name": "Lokdhikhera",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Chhattisgarh",
+      "source": "R",
+      "destination": "DURG",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 35,
+      "train_numbers": [
+        "07004",
+        "08060",
+        "08787",
+        "12069",
+        "12102",
+        "12130",
+        "12409",
+        "12441",
+        "12574",
+        "12787",
+        "12810",
+        "12824",
+        "12854",
+        "12855",
+        "12860",
+        "12950",
+        "13288",
+        "15159",
+        "16327",
+        "18030",
+        "18202",
+        "18210",
+        "18237",
+        "18239",
+        "18242",
+        "18405",
+        "18425",
+        "18473",
+        "22815",
+        "28242",
+        "58111",
+        "58117",
+        "58205",
+        "58530",
+        "58703"
+      ],
+      "seconds": 0.008,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12130",
+          "train_name": "HOWRAH - PUNE Azad Hind SF Exp",
+          "service_date": "2026-12-20",
+          "source": "R",
+          "destination": "DURG",
+          "departure": "2026-12-21T11:00:00+05:30",
+          "arrival": "2026-12-21T11:40:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "RAIPUR JN",
+          "destination_name": "DURG",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Chhattisgarh",
+      "source": "AGB",
+      "destination": "AGZ",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "58501"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "58501",
+          "train_name": "Visakhapatnam Kirandul Passenger",
+          "service_date": "2026-12-21",
+          "source": "AGB",
+          "destination": "AGZ",
+          "departure": "2026-12-21T15:52:00+05:30",
+          "arrival": "2026-12-21T16:03:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "AMBAGAON",
+          "destination_name": "AMAGURA",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Telangana",
+      "source": "SC",
+      "destination": "KZJ",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 31,
+      "train_numbers": [
+        "07607",
+        "08566",
+        "08568",
+        "09735",
+        "11019",
+        "12429",
+        "12437",
+        "12493",
+        "12706",
+        "12707",
+        "12710",
+        "12714",
+        "12721",
+        "12723",
+        "12728",
+        "12738",
+        "12750",
+        "12760",
+        "12764",
+        "12791",
+        "17035",
+        "17037",
+        "17050",
+        "17202",
+        "17205",
+        "17214",
+        "17233",
+        "17406",
+        "18510",
+        "18646",
+        "57625"
+      ],
+      "seconds": 0.01,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12429",
+          "train_name": "Bangalore - Hazrat Nizamuddin Rajdhani Express",
+          "service_date": "2026-12-20",
+          "source": "SC",
+          "destination": "KZJ",
+          "departure": "2026-12-21T07:50:00+05:30",
+          "arrival": "2026-12-21T09:28:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "SECUNDERABAD JN",
+          "destination_name": "KAZIPET JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Telangana",
+      "source": "RPK",
+      "destination": "GGD",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 2,
+      "train_numbers": [
+        "57517",
+        "57660"
+      ],
+      "seconds": 0.002,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "57660",
+          "train_name": "Falaknuma Gulbarga Passenger",
+          "service_date": "2026-12-21",
+          "source": "RPK",
+          "destination": "GGD",
+          "departure": "2026-12-21T07:18:00+05:30",
+          "arrival": "2026-12-21T07:23:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "RAVALPALLI KALA",
+          "destination_name": "GULLAGUDA",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Andhra Pradesh",
+      "source": "BZA",
+      "destination": "RJY",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 43,
+      "train_numbers": [
+        "08004",
+        "08056",
+        "08566",
+        "08568",
+        "11019",
+        "12515",
+        "12659",
+        "12704",
+        "12718",
+        "12728",
+        "12738",
+        "12740",
+        "12750",
+        "12804",
+        "12806",
+        "12829",
+        "12840",
+        "12842",
+        "12862",
+        "12864",
+        "12890",
+        "12897",
+        "13352",
+        "16309",
+        "16323",
+        "17016",
+        "17203",
+        "17205",
+        "17209",
+        "17239",
+        "17487",
+        "17643",
+        "18048",
+        "18310",
+        "18402",
+        "18464",
+        "18510",
+        "18646",
+        "57201",
+        "57225",
+        "57231",
+        "57257",
+        "57271"
+      ],
+      "seconds": 0.013,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "16309",
+          "train_name": "Ernakulam-Patna Express",
+          "service_date": "2026-12-20",
+          "source": "BZA",
+          "destination": "RJY",
+          "departure": "2026-12-21T13:20:00+05:30",
+          "arrival": "2026-12-21T15:27:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "VIJAYAWADA JN",
+          "destination_name": "RAJAMUNDRY",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Andhra Pradesh",
+      "source": "ARK",
+      "destination": "GPJ",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "58501"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "58501",
+          "train_name": "Visakhapatnam Kirandul Passenger",
+          "service_date": "2026-12-21",
+          "source": "ARK",
+          "destination": "GPJ",
+          "departure": "2026-12-21T10:55:00+05:30",
+          "arrival": "2026-12-21T11:07:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Arakku",
+          "destination_name": "Gorapur",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Karnataka",
+      "source": "SBC",
+      "destination": "MYS",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 17,
+      "train_numbers": [
+        "06202",
+        "12007",
+        "12614",
+        "16216",
+        "16222",
+        "16231",
+        "16517",
+        "16558",
+        "16560",
+        "16731",
+        "17304",
+        "56214",
+        "56230",
+        "56232",
+        "56233",
+        "56238",
+        "56264"
+      ],
+      "seconds": 0.006,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12007",
+          "train_name": "CHENNAI CENT - MYSORE Shatabdi Express",
+          "service_date": "2026-12-21",
+          "source": "SBC",
+          "destination": "MYS",
+          "departure": "2026-12-21T11:00:00+05:30",
+          "arrival": "2026-12-21T13:00:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BANGALORE CITY JN",
+          "destination_name": "MYSORE JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Karnataka",
+      "source": "BNHL",
+      "destination": "CTA",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "56910"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "56910",
+          "train_name": "Bangalore Passenger",
+          "service_date": "2026-12-21",
+          "source": "BNHL",
+          "destination": "CTA",
+          "departure": "2026-12-21T19:50:00+05:30",
+          "arrival": "2026-12-21T20:18:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Bellenahalli",
+          "destination_name": "Chitradurg",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Tamil Nadu",
+      "source": "MAS",
+      "destination": "AJJ",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 30,
+      "train_numbers": [
+        "06001",
+        "06003",
+        "06005",
+        "06007",
+        "06009",
+        "06011",
+        "11028",
+        "12601",
+        "12607",
+        "12609",
+        "12639",
+        "12657",
+        "12671",
+        "12673",
+        "12675",
+        "12679",
+        "12695",
+        "13351",
+        "16041",
+        "16053",
+        "16057",
+        "16089",
+        "16203",
+        "16222",
+        "16627",
+        "16669",
+        "17311",
+        "18189",
+        "43401",
+        "56001"
+      ],
+      "seconds": 0.009,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12675",
+          "train_name": "Kovai Express",
+          "service_date": "2026-12-21",
+          "source": "MAS",
+          "destination": "AJJ",
+          "departure": "2026-12-21T06:15:00+05:30",
+          "arrival": "2026-12-21T07:13:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "CHENNAI CENTRAL",
+          "destination_name": "ARAKKONAM",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Tamil Nadu",
+      "source": "CII",
+      "destination": "DG",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "56703"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "56703",
+          "train_name": "TIRUCHCHIRAPALI - DINDIGUL PASSENGER",
+          "service_date": "2026-12-21",
+          "source": "CII",
+          "destination": "DG",
+          "departure": "2026-12-21T18:56:00+05:30",
+          "arrival": "2026-12-21T20:25:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "CHETTIYAPATTI",
+          "destination_name": "DINDIGUL JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Kerala",
+      "source": "ERS",
+      "destination": "TVC",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 15,
+      "train_numbers": [
+        "12075",
+        "12432",
+        "12626",
+        "12998",
+        "16128",
+        "16301",
+        "16303",
+        "16321",
+        "16324",
+        "16325",
+        "16331",
+        "16341",
+        "16345",
+        "16603",
+        "16605"
+      ],
+      "seconds": 0.005,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12075",
+          "train_name": "Kozhikode-Trivandrum Jan Shatabdi Express",
+          "service_date": "2026-12-21",
+          "source": "ERS",
+          "destination": "TVC",
+          "departure": "2026-12-21T17:25:00+05:30",
+          "arrival": "2026-12-21T20:55:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "ERNAKULAM JN",
+          "destination_name": "TRIVANDRUM CENTRAL",
+          "intermediate_stations": [
+            {
+              "code": "ALLP",
+              "name": "ALLEPPEY"
+            },
+            {
+              "code": "KYJ",
+              "name": "KAYANKULAM JN"
+            },
+            {
+              "code": "QLN",
+              "name": "KOLLAM JN"
+            },
+            {
+              "code": "VAK",
+              "name": "VARKALA"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Kerala",
+      "source": "KALD",
+      "destination": "KQK",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "56656"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "56656",
+          "train_name": "Kannur Passenger",
+          "service_date": "2026-12-21",
+          "source": "KALD",
+          "destination": "KQK",
+          "departure": "2026-12-21T17:40:00+05:30",
+          "arrival": "2026-12-21T17:46:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Kalanad",
+          "destination_name": "KOTIKULAM",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Jharkhand",
+      "source": "RNC",
+      "destination": "TATA",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 2,
+      "train_numbers": [
+        "18618",
+        "58662"
+      ],
+      "seconds": 0.002,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "18618",
+          "train_name": "Ranchi-Howrah Intercity",
+          "service_date": "2026-12-21",
+          "source": "RNC",
+          "destination": "TATA",
+          "departure": "2026-12-21T06:00:00+05:30",
+          "arrival": "2026-12-21T10:05:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "RANCHI",
+          "destination_name": "TATANAGAR JN",
+          "intermediate_stations": [
+            {
+              "code": "MURI",
+              "name": "MURI"
+            },
+            {
+              "code": "JAA",
+              "name": "JHALIDA"
+            },
+            {
+              "code": "GUG",
+              "name": "GARH JAIPUR"
+            },
+            {
+              "code": "PRR",
+              "name": "PURULIA JN"
+            },
+            {
+              "code": "CNI",
+              "name": "CHANDIL JN"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Jharkhand",
+      "source": "HHG",
+      "destination": "KMND",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "53358"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "53358",
+          "train_name": "Dehari On Sone - Barkakana Passenger",
+          "service_date": "2026-12-21",
+          "source": "HHG",
+          "destination": "KMND",
+          "departure": "2026-12-21T20:38:00+05:30",
+          "arrival": "2026-12-21T20:50:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "HEHEGARA HALT (E)",
+          "destination_name": "KUMENDI",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Goa",
+      "source": "MAO",
+      "destination": "THVM",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 7,
+      "train_numbers": [
+        "10104",
+        "10112",
+        "12052",
+        "12617",
+        "12977",
+        "16346",
+        "50108"
+      ],
+      "seconds": 0.003,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12052",
+          "train_name": "MADGAON - DADAR Jan Shatabdi Exp",
+          "service_date": "2026-12-21",
+          "source": "MAO",
+          "destination": "THVM",
+          "departure": "2026-12-21T14:30:00+05:30",
+          "arrival": "2026-12-21T15:14:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "MADGAON",
+          "destination_name": "THIVIM",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Goa",
+      "source": "BLLI",
+      "destination": "MAO",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "56640"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "56640",
+          "train_name": "Mangalore-Verna Passenger",
+          "service_date": "2026-12-21",
+          "source": "BLLI",
+          "destination": "MAO",
+          "departure": "2026-12-21T11:55:00+05:30",
+          "arrival": "2026-12-21T12:40:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BALLI",
+          "destination_name": "MADGAON",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Uttarakhand",
+      "source": "DDN",
+      "destination": "HW",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 12,
+      "train_numbers": [
+        "12018",
+        "12056",
+        "12206",
+        "12288",
+        "12688",
+        "13010",
+        "14042",
+        "14114",
+        "14120",
+        "14266",
+        "19020",
+        "54342"
+      ],
+      "seconds": 0.004,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12056",
+          "train_name": "Dehradun Jan Shatabdi Express",
+          "service_date": "2026-12-21",
+          "source": "DDN",
+          "destination": "HW",
+          "departure": "2026-12-21T05:10:00+05:30",
+          "arrival": "2026-12-21T06:17:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "DEHRADUN",
+          "destination_name": "HARIDWAR JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Uttarakhand",
+      "source": "CHRU",
+      "destination": "KEMR",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "55301"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "55301",
+          "train_name": "Moradabad Kathgodam Passenger",
+          "service_date": "2026-12-21",
+          "source": "CHRU",
+          "destination": "KEMR",
+          "departure": "2026-12-21T15:30:00+05:30",
+          "arrival": "2026-12-21T15:40:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "CHAMRUA",
+          "destination_name": "KEMRI",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Haryana",
+      "source": "UMB",
+      "destination": "KKDE",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 19,
+      "train_numbers": [
+        "11058",
+        "11078",
+        "12006",
+        "12012",
+        "12058",
+        "12312",
+        "12460",
+        "12498",
+        "12926",
+        "12984",
+        "14034",
+        "14096",
+        "14218",
+        "14554",
+        "14650",
+        "14732",
+        "14796",
+        "22926",
+        "24034"
+      ],
+      "seconds": 0.006,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12006",
+          "train_name": "Kalka-New Delhi Shatabdi",
+          "service_date": "2026-12-21",
+          "source": "UMB",
+          "destination": "KKDE",
+          "departure": "2026-12-21T07:38:00+05:30",
+          "arrival": "2026-12-21T08:12:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "AMBALA CANT JN",
+          "destination_name": "KURUKSHETRA JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Haryana",
+      "source": "BBDE",
+      "destination": "KFU",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "54303"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "54303",
+          "train_name": "Delhi Kalka Passenger",
+          "service_date": "2026-12-21",
+          "source": "BBDE",
+          "destination": "KFU",
+          "departure": "2026-12-21T18:24:00+05:30",
+          "arrival": "2026-12-21T18:29:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "BABARPUR",
+          "destination_name": "KOHAND",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Chandigarh",
+      "source": "CDG",
+      "destination": "UMB",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 16,
+      "train_numbers": [
+        "12006",
+        "12012",
+        "12058",
+        "12064",
+        "12232",
+        "12312",
+        "12984",
+        "14096",
+        "14218",
+        "14796",
+        "14887",
+        "15012",
+        "22926",
+        "54304",
+        "54512",
+        "54532"
+      ],
+      "seconds": 0.004,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12006",
+          "train_name": "Kalka-New Delhi Shatabdi",
+          "service_date": "2026-12-21",
+          "source": "CDG",
+          "destination": "UMB",
+          "departure": "2026-12-21T06:53:00+05:30",
+          "arrival": "2026-12-21T07:33:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "CHANDIGARH",
+          "destination_name": "AMBALA CANT JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Chandigarh",
+      "source": "CNDM",
+      "destination": "KLK",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 6,
+      "train_numbers": [
+        "12311",
+        "14095",
+        "14795",
+        "14888",
+        "54303",
+        "54531"
+      ],
+      "seconds": 0.002,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "14795",
+          "train_name": "Ekta Express",
+          "service_date": "2026-12-21",
+          "source": "CNDM",
+          "destination": "KLK",
+          "departure": "2026-12-21T10:46:00+05:30",
+          "arrival": "2026-12-21T11:10:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Chandi Mandir",
+          "destination_name": "Kalka",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Puducherry",
+      "source": "PDY",
+      "destination": "VM",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 7,
+      "train_numbers": [
+        "12897",
+        "16116",
+        "56038",
+        "56042",
+        "56862",
+        "56864",
+        "56866"
+      ],
+      "seconds": 0.003,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12897",
+          "train_name": "Puducherry-Bhubaneswar Express",
+          "service_date": "2026-12-21",
+          "source": "PDY",
+          "destination": "VM",
+          "departure": "2026-12-21T18:30:00+05:30",
+          "arrival": "2026-12-21T18:50:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Puducherry",
+          "destination_name": "VILLUPURAM JN",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Puducherry",
+      "source": "VI",
+      "destination": "PDY",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 5,
+      "train_numbers": [
+        "16115",
+        "56037",
+        "56861",
+        "56863",
+        "56865"
+      ],
+      "seconds": 0.002,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "56865",
+          "train_name": "Puducherry-Villupuram Passenger",
+          "service_date": "2026-12-21",
+          "source": "VI",
+          "destination": "PDY",
+          "departure": "2026-12-21T18:04:00+05:30",
+          "arrival": "2026-12-21T18:25:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Villianur",
+          "destination_name": "Puducherry",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Tripura",
+      "source": "AGTL",
+      "destination": "DMR",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 4,
+      "train_numbers": [
+        "15696",
+        "52563",
+        "52575",
+        "52579"
+      ],
+      "seconds": 0.003,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "15696",
+          "train_name": "Agartala Lumding Express",
+          "service_date": "2026-12-21",
+          "source": "AGTL",
+          "destination": "DMR",
+          "departure": "2026-12-21T14:10:00+05:30",
+          "arrival": "2026-12-21T17:55:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Agartala",
+          "destination_name": "Dharmanagar",
+          "intermediate_stations": [
+            {
+              "code": "JGNR",
+              "name": "Jogendranagar"
+            },
+            {
+              "code": "JRNA",
+              "name": "Jirania"
+            },
+            {
+              "code": "TLMR",
+              "name": "Teliamura"
+            },
+            {
+              "code": "ABSA",
+              "name": "Ambassa"
+            },
+            {
+              "code": "MANU",
+              "name": "Manu"
+            },
+            {
+              "code": "KUGT",
+              "name": "Kumarghat"
+            },
+            {
+              "code": "PEC",
+              "name": "Pencharthal"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Tripura",
+      "source": "NPU",
+      "destination": "CBZ",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "52563"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "52563",
+          "train_name": "Agartala Silchar Passenger",
+          "service_date": "2026-12-21",
+          "source": "NPU",
+          "destination": "CBZ",
+          "departure": "2026-12-21T16:05:00+05:30",
+          "arrival": "2026-12-21T16:16:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Nadiapur",
+          "destination_name": "Churaibari",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Nagaland",
+      "source": "DMV",
+      "destination": "LMG",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 13,
+      "train_numbers": [
+        "02423",
+        "02435",
+        "12068",
+        "12235",
+        "12423",
+        "12435",
+        "14055",
+        "15604",
+        "15606",
+        "15666",
+        "15670",
+        "15718",
+        "15903"
+      ],
+      "seconds": 0.006,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "15670",
+          "train_name": "Nagaland Express",
+          "service_date": "2026-12-21",
+          "source": "DMV",
+          "destination": "LMG",
+          "departure": "2026-12-21T06:30:00+05:30",
+          "arrival": "2026-12-21T07:48:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "DIMAPUR",
+          "destination_name": "LUMDING JN",
+          "intermediate_stations": [
+            {
+              "code": "DPU",
+              "name": "DIPHU"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Nagaland",
+      "source": "DSR",
+      "destination": "RXR",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "55901"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "55901",
+          "train_name": "Lumding Tinsukia Passenger",
+          "service_date": "2026-12-21",
+          "source": "DSR",
+          "destination": "RXR",
+          "departure": "2026-12-21T08:09:00+05:30",
+          "arrival": "2026-12-21T08:19:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "DHANSIRI",
+          "destination_name": "RANGAPAHAR",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Arunachal Pradesh",
+      "source": "NHLN",
+      "destination": "HMY",
+      "case": "regional pair",
+      "date": "2026-12-27",
+      "status": "no direct in seven-day sample",
+      "direct_count": 0,
+      "train_numbers": [],
+      "seconds": 0.0,
+      "truncated": false,
+      "example": []
+    },
+    {
+      "region": "Arunachal Pradesh",
+      "case": "small station",
+      "status": "no boarding station in labelled regional directory"
+    },
+    {
+      "region": "Himachal Pradesh",
+      "source": "KLK",
+      "destination": "SML",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 6,
+      "train_numbers": [
+        "02451",
+        "02453",
+        "52451",
+        "52453",
+        "52455",
+        "52457"
+      ],
+      "seconds": 0.002,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "52451",
+          "train_name": "Shivalik Deluxe Express",
+          "service_date": "2026-12-21",
+          "source": "KLK",
+          "destination": "SML",
+          "departure": "2026-12-21T05:30:00+05:30",
+          "arrival": "2026-12-21T10:15:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Kalka",
+          "destination_name": "Shimla",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Himachal Pradesh",
+      "source": "GMM",
+      "destination": "KOTI",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "52457"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "52457",
+          "train_name": "Kalka Shimla Passenger",
+          "service_date": "2026-12-21",
+          "source": "GMM",
+          "destination": "KOTI",
+          "departure": "2026-12-21T04:34:00+05:30",
+          "arrival": "2026-12-21T04:51:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Gumman",
+          "destination_name": "Koti",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Meghalaya",
+      "source": "MNDP",
+      "destination": "GHY",
+      "case": "regional pair",
+      "date": "2026-12-27",
+      "status": "no direct in seven-day sample",
+      "direct_count": 0,
+      "train_numbers": [],
+      "seconds": 0.0,
+      "truncated": false,
+      "example": []
+    },
+    {
+      "region": "Meghalaya",
+      "case": "small station",
+      "status": "no boarding station in labelled regional directory"
+    },
+    {
+      "region": "Manipur",
+      "source": "JRBM",
+      "destination": "SCL",
+      "case": "regional pair",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "52566"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "52566",
+          "train_name": "JIRIBAM - SILCHAR MG Passenger",
+          "service_date": "2026-12-21",
+          "source": "JRBM",
+          "destination": "SCL",
+          "departure": "2026-12-21T11:45:00+05:30",
+          "arrival": "2026-12-21T14:45:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "JIRIBAM",
+          "destination_name": "SILCHAR",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Manipur",
+      "source": "JRBM",
+      "destination": "SCL",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "52566"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "52566",
+          "train_name": "JIRIBAM - SILCHAR MG Passenger",
+          "service_date": "2026-12-21",
+          "source": "JRBM",
+          "destination": "SCL",
+          "departure": "2026-12-21T11:45:00+05:30",
+          "arrival": "2026-12-21T14:45:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "JIRIBAM",
+          "destination_name": "SILCHAR",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Mizoram",
+      "source": "BHRB",
+      "destination": "SCL",
+      "case": "regional pair",
+      "date": "2026-12-27",
+      "status": "no direct in seven-day sample",
+      "direct_count": 0,
+      "train_numbers": [],
+      "seconds": 0.0,
+      "truncated": false,
+      "example": []
+    },
+    {
+      "region": "Mizoram",
+      "source": "BHRB",
+      "destination": "JMRA",
+      "case": "small station",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 1,
+      "train_numbers": [
+        "52568"
+      ],
+      "seconds": 0.001,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "52568",
+          "train_name": "Bhairabhi Badarpur Passenger",
+          "service_date": "2026-12-21",
+          "source": "BHRB",
+          "destination": "JMRA",
+          "departure": "2026-12-21T13:30:00+05:30",
+          "arrival": "2026-12-21T14:06:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "Bhairabi",
+          "destination_name": "Jamira",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Recovered schedules",
+      "source": "JU",
+      "destination": "PPR",
+      "case": "terminal recovery",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 4,
+      "train_numbers": [
+        "04858",
+        "54704",
+        "54812",
+        "54823"
+      ],
+      "seconds": 0.002,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "54823",
+          "train_name": "Jodhpur Hissar passenger",
+          "service_date": "2026-12-21",
+          "source": "JU",
+          "destination": "PPR",
+          "departure": "2026-12-21T11:10:00+05:30",
+          "arrival": "2026-12-21T12:08:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "JODHPUR JN",
+          "destination_name": "PIPAR ROAD JN",
+          "intermediate_stations": [
+            {
+              "code": "RKB",
+              "name": "RAIKA BAGH"
+            },
+            {
+              "code": "BNO",
+              "name": "BANAR"
+            },
+            {
+              "code": "JWL",
+              "name": "JAJIWAL"
+            },
+            {
+              "code": "AAS",
+              "name": "ASRANADA"
+            },
+            {
+              "code": "KSW",
+              "name": "KHERI SALWA"
+            }
+          ],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Recovered schedules",
+      "source": "R",
+      "destination": "DURG",
+      "case": "terminal recovery",
+      "date": "2026-12-21",
+      "status": "verified direct",
+      "direct_count": 35,
+      "train_numbers": [
+        "07004",
+        "08060",
+        "08787",
+        "12069",
+        "12102",
+        "12130",
+        "12409",
+        "12441",
+        "12574",
+        "12787",
+        "12810",
+        "12824",
+        "12854",
+        "12855",
+        "12860",
+        "12950",
+        "13288",
+        "15159",
+        "16327",
+        "18030",
+        "18202",
+        "18210",
+        "18237",
+        "18239",
+        "18242",
+        "18405",
+        "18425",
+        "18473",
+        "22815",
+        "28242",
+        "58111",
+        "58117",
+        "58205",
+        "58530",
+        "58703"
+      ],
+      "seconds": 0.009,
+      "truncated": false,
+      "example": [
+        {
+          "train_code": "12130",
+          "train_name": "HOWRAH - PUNE Azad Hind SF Exp",
+          "service_date": "2026-12-20",
+          "source": "R",
+          "destination": "DURG",
+          "departure": "2026-12-21T11:00:00+05:30",
+          "arrival": "2026-12-21T11:40:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "RAIPUR JN",
+          "destination_name": "DURG",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "connecting": {
+    "source": "R",
+    "destination": "DBRG",
+    "date": "2026-12-19",
+    "direct": 0,
+    "connecting": 1,
+    "fastest_minutes": 2860,
+    "legs": [
+      {
+        "train_code": "15611",
+        "train_name": "Lokmanya Tilak (T)-Kamakhya Karmabhoomi Express",
+        "service_date": "2026-12-18",
+        "source": "R",
+        "destination": "NJP",
+        "departure": "2026-12-19T06:05:00+05:30",
+        "arrival": "2026-12-20T09:15:00+05:30",
+        "travel_class": null,
+        "fare_paise": null,
+        "source_name": "RAIPUR JN",
+        "destination_name": "NEW JALPAIGURI",
+        "intermediate_stations": [
+          {
+            "code": "BSP",
+            "name": "BILASPUR JN"
+          },
+          {
+            "code": "JSG",
+            "name": "JHARSUGUDA JN"
+          },
+          {
+            "code": "ROU",
+            "name": "ROURKELA"
+          },
+          {
+            "code": "TATA",
+            "name": "TATANAGAR JN"
+          },
+          {
+            "code": "KGP",
+            "name": "KHARAGPUR JN"
+          },
+          {
+            "code": "HWH",
+            "name": "HOWRAH JN"
+          },
+          {
+            "code": "BWN",
+            "name": "BARDDHAMAN JN"
+          },
+          {
+            "code": "RPH",
+            "name": "RAMPUR HAT"
+          },
+          {
+            "code": "MLDT",
+            "name": "MALDA TOWN"
+          }
+        ],
+        "operating_weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "train_code": "12236",
+        "train_name": "NEW DELHI - DIBRUGARH Rajdhani Exp",
+        "service_date": "2026-12-19",
+        "source": "NJP",
+        "destination": "DBRG",
+        "departure": "2026-12-20T12:05:00+05:30",
+        "arrival": "2026-12-21T05:45:00+05:30",
+        "travel_class": null,
+        "fare_paise": null,
+        "source_name": "NEW JALPAIGURI",
+        "destination_name": "DIBRUGARH",
+        "intermediate_stations": [
+          {
+            "code": "NCB",
+            "name": "NEW COOCH BEHAR"
+          },
+          {
+            "code": "NOQ",
+            "name": "NEW ALIPURDAUR"
+          },
+          {
+            "code": "KOJ",
+            "name": "KOKRAJHAR"
+          },
+          {
+            "code": "NBQ",
+            "name": "NEW BONGAIGAON"
+          },
+          {
+            "code": "GHY",
+            "name": "GUWAHATI"
+          },
+          {
+            "code": "LMG",
+            "name": "LUMDING JN"
+          },
+          {
+            "code": "DPU",
+            "name": "DIPHU"
+          },
+          {
+            "code": "DMV",
+            "name": "DIMAPUR"
+          },
+          {
+            "code": "MXN",
+            "name": "MARIANI JN"
+          },
+          {
+            "code": "SLGR",
+            "name": "SIMALUGURI JN"
+          }
+        ],
+        "operating_weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "nearby": {
+    "source": "NGPB",
+    "destination": "CSMT",
+    "date": "2026-12-19",
+    "direct": 0,
+    "connecting": 0,
+    "nearby": 372,
+    "example": {
+      "key": "5ce301a16126714aaa96adb632d2b569e41980e70b5cd15af2bb845bc6215eef",
+      "legs": [
+        {
+          "train_code": "12290",
+          "train_name": "Nagpur-Mumbai CST Duronto Express",
+          "service_date": "2026-12-19",
+          "source": "NGP",
+          "destination": "CSMT",
+          "departure": "2026-12-19T20:50:00+05:30",
+          "arrival": "2026-12-20T07:50:00+05:30",
+          "travel_class": null,
+          "fare_paise": null,
+          "source_name": "NAGPUR",
+          "destination_name": "MUMBAI CST",
+          "intermediate_stations": [],
+          "operating_weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "duration_minutes": 660,
+      "onboard_minutes": 660,
+      "waiting_minutes": 0,
+      "changes": 0,
+      "fare_paise": null,
+      "score": 100.0,
+      "reason": "Weighted elapsed time, waiting and changes. Comparable fares are unavailable. Nearby-station distance is included in the score at 15% before missing-value normalization. Daytime timing breaks otherwise equal rankings.",
+      "nearby": {
+        "requested_source": "NGPB",
+        "requested_destination": "CSMT",
+        "source_distance_km": 0.92,
+        "destination_distance_km": 0.0
+      },
+      "dataset_notice": "Imported timetable snapshot. Verify schedules with Indian Railways. Live status, availability and fares are unavailable in this snapshot.",
+      "transfer_variations": []
+    }
+  },
+  "station_count": 9887,
+  "routable_count": 7360,
+  "integrity": "ok",
+  "foreign_key_violations": 0
+}

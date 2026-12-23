@@ -1,75 +1,290 @@
-# ALTRAIL INDIA
+# 🚆 Indian Railway Data (Open Dataset)
 
-**Intelligent Alternative Train Route Recommendation System**
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Dataset](https://img.shields.io/badge/Data%20Format-JSON-blue.svg)](https://www.json.org/)
+[![Stations](https://img.shields.io/badge/Stations-8%2C990%2B-orange.svg)](#-stationsjson)
+[![Trains](https://img.shields.io/badge/Trains-5%2C208%2B-green.svg)](#-trainsjson)
 
-*Intelligence Behind Every Journey.*
+A structured, comprehensive, and developer-friendly open dataset of the **Indian Railways network**. This repository contains clean JSON datasets covering **8,990+ railway stations** (with geocoded coordinates, state, zone, and address) and **5,208+ trains** (with full route schedules, halt timings, journey days, and running days).
 
-ALTRAIL INDIA is a third-year B.Tech mini project. It helps users plan railway journeys by finding direct trains and valid connections between trains. Users can compare estimated fare, total travel time, waiting time, and the number of train changes.
+---
 
-## Project status
+## 📌 Dataset Summary
 
-The final Simplified Smart Edition local academic release connects a NiceGUI dashboard, a FastAPI backend and separate imported and synthetic SQLite timetables. It calculates and ranks journeys, preserves signed-in account data, and provides protected administration and analytics. The [V2.1 development report](FRONTEND_IMPROVEMENTS_V2_1.md) describes the updated password policy, budget controls, navigation, and search verification. The Simplified Smart Edition keeps five passenger navigation entries and a default-on Smart Alternative Finder, with optional filters under Advanced Options. See the [user guide](USER_GUIDE.md) and [student explanation and demo](SIMPLE_PROJECT_EXPLANATION.md).
+| File | Description | Records | File Size | Key Features |
+| :--- | :--- | :--- | :--- | :--- |
+| [`stations.json`](./stations.json) | Railway station directory | **8,990** | ~1.9 MB | Station codes, names, states, railway zones, addresses, latitude & longitude |
+| [`trains.json`](./trains.json) | Train master directory & schedules | **5,208** | ~96.6 MB | Train number, name, type, source, destination, weekly running days, distance, ordered route with arrival/departure times |
 
-The [passenger recommendation policy](RECOMMENDATION_POLICY.md) explains the initial 5–10 recommendation target overall, distinct train combinations, retained transfer options and release verification checks.
+---
 
-The latest [nationwide database upgrade report](NATIONWIDE_DATABASE_UPGRADE.md) documents the expanded station directory and timetable recovery. The imported database contains 9,887 directory stations, 4,831 searchable trains and 307 identifiable trains with unavailable schedules. The earlier [nationwide timetable coverage report](NATIONWIDE_COVERAGE.md) preserves the version-5 evaluation for comparison.
+## 📂 Data Schemas & Structure
 
-## Run the dashboard
+### 1. `stations.json`
 
-For the first launch, double-click `SETUP_ALTRAIL_INDIA.bat` and wait for setup. Then double-click `START_ALTRAIL_INDIA.bat` to start the imported API and dashboard. Use `START_ALTRAIL_INDIA.bat -Synthetic` for the original demonstration. For manual startup, start the chosen backend first, then run this command from the project folder in Windows Command Prompt:
+An array of JSON objects representing Indian Railway stations.
 
-```cmd
-cmd /d /c "set SSLKEYLOGFILE=&& .venv\Scripts\python.exe app.py"
+```json
+[
+  {
+    "code": "BDHL",
+    "name": "Badhal",
+    "state": "Rajasthan",
+    "zone": "NWR",
+    "address": "Kishangarh Renwal, Rajasthan",
+    "coordinates": {
+      "longitude": 75.4516454,
+      "latitude": 27.2520587
+    }
+  }
+]
 ```
 
-Open [the local dashboard](http://127.0.0.1:8080). The command clears the optional TLS key logging setting for the child process while leaving certificate verification enabled.
+#### Field Specifications:
 
-## Run the synthetic demonstration backend
+| Field | Type | Description | Example |
+| :--- | :--- | :--- | :--- |
+| `code` | `string` | Unique IRCTC / Indian Railways station code | `"NDLS"`, `"BDHL"` |
+| `name` | `string` | Official name of the station | `"New Delhi"`, `"Badhal"` |
+| `state` | `string` | State / Union Territory where the station is located | `"Rajasthan"`, `"Delhi"` |
+| `zone` | `string` | Railway Zone code (e.g., NR, NWR, SR, CR, WR, ER, ECR) | `"NWR"` |
+| `address` | `string` | Locality / city and state address | `"Kishangarh Renwal, Rajasthan"` |
+| `coordinates.latitude` | `number` | Latitude coordinate (WGS84 decimal degrees) | `27.2520587` |
+| `coordinates.longitude` | `number` | Longitude coordinate (WGS84 decimal degrees) | `75.4516454` |
 
-From the project folder in Windows Command Prompt:
+---
 
-```cmd
-.venv\Scripts\python.exe -m database.seed
-.venv\Scripts\python.exe -m backend.demo
-cmd /d /c "set SSLKEYLOGFILE=&& .venv\Scripts\python.exe -m uvicorn backend.api:app --host 127.0.0.1 --port 8081"
+### 2. `trains.json`
+
+An array of JSON objects representing trains operating across India with complete route details and intermediate stops.
+
+```json
+[
+  {
+    "trainNumber": "12951",
+    "trainName": "MUMBAI TEJAS RAJDHANI",
+    "type": "Raj",
+    "source": {
+      "code": "MMCT",
+      "name": "MUMBAI CENTRAL"
+    },
+    "destination": {
+      "code": "NDLS",
+      "name": "NEW DELHI"
+    },
+    "runningDays": {
+      "SUN": true,
+      "MON": true,
+      "TUE": true,
+      "WED": true,
+      "THU": true,
+      "FRI": true,
+      "SAT": true
+    },
+    "overallDistanceKm": 1386,
+    "completeOrderedRoute": [
+      {
+        "sequence": 1,
+        "stationCode": "MMCT",
+        "stationName": "MUMBAI CENTRAL",
+        "arrivalTime": null,
+        "departureTime": "17:00:00",
+        "journeyDay": 1,
+        "distance": 0
+      },
+      {
+        "sequence": 2,
+        "stationCode": "BVI",
+        "stationName": "BORIVALI",
+        "arrivalTime": "17:22:00",
+        "departureTime": "17:24:00",
+        "journeyDay": 1,
+        "distance": 30
+      },
+      {
+        "sequence": 8,
+        "stationCode": "NDLS",
+        "stationName": "NEW DELHI",
+        "arrivalTime": "08:32:00",
+        "departureTime": null,
+        "journeyDay": 2,
+        "distance": 1386
+      }
+    ]
+  }
+]
 ```
 
-For the imported timetable backend, run `python -m database.railway_import`, then `python -m uvicorn backend.api:imported_app --factory --host 127.0.0.1 --port 8081` using the environment interpreter. Set ALTRAIL_TIMETABLE_MODE=imported for the frontend. The seed initializes `data/altrail_india.db` and can be run repeatedly. The demo prints actual synthetic search results. Use the [local API docs](http://127.0.0.1:8081/docs) or read the [API contract](API_GUIDE.md), [dataset guide](DATASET_GUIDE.md), and [algorithm guide](ALGORITHM_GUIDE.md).
+#### Field Specifications:
 
-## Brand and website
+| Field | Type | Description |
+| :--- | :--- | :--- |
+| `trainNumber` | `string` | 5-digit Indian Railways train number (e.g. `"12951"`, `"04601"`) |
+| `trainName` | `string` | Official name of the train |
+| `type` | `string` | Category (e.g., `Raj` (Rajdhani), `SF` (Superfast), `Exp` (Express), `Pass` (Passenger), `MEMU`, `DEMU`, `Drnt` (Duronto), `GR` (Garib Rath)) |
+| `source` | `object` | Origin station containing `code` and `name` |
+| `destination` | `object` | Terminating station containing `code` and `name` |
+| `runningDays` | `object` | Days of the week (`SUN`-`SAT`) with boolean flags indicating active schedule |
+| `overallDistanceKm` | `number` | Total journey distance in kilometers |
+| `completeOrderedRoute` | `array` | Sequential list of all stopping stations and halts |
+| ↳ `sequence` | `number` | Stop order index (starts at 1) |
+| ↳ `stationCode` | `string` | Station code for this stop |
+| ↳ `stationName` | `string` | Station name for this stop |
+| ↳ `arrivalTime` | `string` \| `null` | Arrival time in `HH:MM:SS` (or `null` at origin) |
+| ↳ `departureTime` | `string` \| `null` | Departure time in `HH:MM:SS` (or `null` at destination) |
+| ↳ `journeyDay` | `number` | Day count of the journey (1 for day 1, 2 for day 2, etc.) |
+| ↳ `distance` | `number` | Cumulative distance in km from source |
 
-ALTRAIL INDIA is a professional Indian travel technology brand. Its approved logo concept combines a modern train, connected railway route nodes, and an interconnected A/L monogram. The homepage is an Intelligent Dashboard with collapsible sidebar navigation and light and dark appearances.
+---
 
-The [design system](DESIGN_SYSTEM.md) defines the official palette, typography, and component rules.
+## 🚀 Quickstart & Usage Examples
 
-## Requirements
+### 🐍 Python
 
-| Component | Planned use |
-| --- | --- |
-| Python | Main programming language. Python 3.13.17 is available in this workspace. |
-| pip | Install the versions listed in [requirements.txt](requirements.txt) inside the project virtual environment. |
-| HTTPX2 | Sends asynchronous requests from the NiceGUI server to FastAPI. |
-| NiceGUI | Build the responsive web interface using Python. |
-| FastAPI | Provide the backend architecture and HTTP endpoints. |
-| SQLite | Store railway data, user accounts, saved journeys, and search history. |
-| Pandas and NumPy | Validate and analyze railway data and process numerical metrics. |
-| Plotly | Visualize railway data and search analytics. |
-| BFS, Dijkstra, and weighted scoring | Discover connections, find fast routes, and rank feasible journeys. |
-| Pytest | Test data handling, route calculations, and application behavior. |
-| Microsoft Edge | Verify the website in desktop and narrow browser layouts. |
-| Git | Track project changes as development progresses. |
+#### 1. Load Data and Search for a Station
+```python
+import json
 
-Setup commands will use `python` and `python -m pip`. The latter runs pip with the same Python interpreter used by the project. The interface will be written in NiceGUI without Streamlit, React, Vite, or manually authored HTML, CSS, or JavaScript.
+# Load stations
+with open("stations.json", "r", encoding="utf-8") as f:
+    stations = json.load(f)
 
-## Demonstration data
+# Find station by code
+station_code = "NDLS"
+station = next((s for s in stations if s["code"] == station_code), None)
+print(f"Station: {station['name']}, State: {station['state']}, Zone: {station['zone']}")
+print(f"Coordinates: {station['coordinates']['latitude']}, {station['coordinates']['longitude']}")
+```
 
-**Find My Journey** sends a validated request to the local backend. **Open demo preview** shows the separate presentation fixtures. Saved journeys, history and supported preferences persist in SQLite. Login survives a page reload while the frontend is running and the session remains valid.
+#### 2. Search for Trains and View Timetable
+```python
+import json
 
-The primary database uses the original 10-station fixture. The optional 50-station, 100-train fixture is isolated. Read the [dataset guide](DATASET_GUIDE.md), [research results](RESEARCH_RESULTS.md), [startup guide](STARTUP_GUIDE.md), and [deployment checklist](DEPLOYMENT_GUIDE.md). The [viva guide](VIVA_GUIDE.md) summarizes the project’s core concepts.
+# Load trains
+with open("trains.json", "r", encoding="utf-8") as f:
+    trains = json.load(f)
 
-## Imported timetable option
+# Find train by number
+train_num = "12951"
+train = next((t for t in trains if t["trainNumber"] == train_num), None)
 
-Use the [imported timetable guide](REAL_DATASET_GUIDE.md) to load the separately maintained snapshot and start the local imported dashboard. The source collection date is unverified. The [data-quality report](DATA_QUALITY_REPORT.md), [research results](REAL_DATASET_RESEARCH_RESULTS.md) and [railway API guide](RAILWAY_API_GUIDE.md) document the available fields, measured search limits and live integration status.
+if train:
+    print(f"🚆 {train['trainNumber']} - {train['trainName']} ({train['type']})")
+    print(f"Route: {train['source']['name']} ➔ {train['destination']['name']} ({train['overallDistanceKm']} km)")
+    print("\n--- Stops ---")
+    for stop in train["completeOrderedRoute"]:
+        arr = stop["arrivalTime"] or "Origin"
+        dep = stop["departureTime"] or "Destination"
+        print(f"[{stop['sequence']:02d}] {stop['stationCode']:<5} {stop['stationName']:<25} Arr: {arr:<10} Dep: {dep:<10} Day {stop['journeyDay']}")
+```
 
-## Final team handover
-Extract the ZIP and run `SETUP_ALTRAIL_INDIA.bat`, then `START_ALTRAIL_INDIA.bat`. For deployment, Shruti should follow [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) and configure the process environment using [.env.example](.env.example). Use Python 3.13 and a private persistent data directory. See the [final test report](FINAL_TEST_REPORT.md), [database guide](DATABASE_GUIDE.md), [changelog](CHANGELOG.md) and [team handover](TEAM_HANDOVER.md). Public deployment has not taken place.
+#### 3. Find Direct Trains Between Two Stations
+```python
+import json
+
+def find_direct_trains(src_code, dest_code, trains):
+    matches = []
+    for train in trains:
+        station_codes = [s["stationCode"] for s in train["completeOrderedRoute"]]
+        if src_code in station_codes and dest_code in station_codes:
+            src_idx = station_codes.index(src_code)
+            dest_idx = station_codes.index(dest_code)
+            if src_idx < dest_idx:  # verify direction
+                matches.append(train)
+    return matches
+
+with open("trains.json", "r", encoding="utf-8") as f:
+    trains = json.load(f)
+
+results = find_direct_trains("BVI", "NDLS", trains)
+print(f"Found {len(results)} direct trains from BVI to NDLS:")
+for t in results:
+    print(f"- {t['trainNumber']}: {t['trainName']}")
+```
+
+---
+
+### 🌐 JavaScript / Node.js
+
+```javascript
+const fs = require('fs');
+
+// Load stations
+const stations = JSON.parse(fs.readFileSync('stations.json', 'utf8'));
+
+// Filter stations by Zone
+const nwrStations = stations.filter(s => s.zone === 'NWR');
+console.log(`Found ${nwrStations.length} stations in North Western Railway (NWR) zone.`);
+
+// Load trains
+const trains = JSON.parse(fs.readFileSync('trains.json', 'utf8'));
+
+// Find Rajdhani trains
+const rajdhaniTrains = trains.filter(t => t.type === 'Raj');
+console.log(`Found ${rajdhaniTrains.length} Rajdhani Express trains.`);
+```
+
+---
+
+### 🐼 Python Pandas
+
+```python
+import pandas as pd
+
+# Load stations into DataFrame
+df_stations = pd.read_json("stations.json")
+print("Top 5 States by station count:")
+print(df_stations["state"].value_counts().head(5))
+
+# Load trains into DataFrame
+df_trains = pd.read_json("trains.json")
+print("\nTrain count by type:")
+print(df_trains["type"].value_counts())
+```
+
+---
+
+## 💡 Potential Use Cases
+
+- 🗺️ **GIS & Railway Map Visualizations**: Plot railway stations and interconnecting routes on interactive maps (Leaflet, Mapbox, Deck.gl, QGIS).
+- 🔍 **Trip & Route Planning Applications**: Build custom graph-based routing algorithms, Dijkstra transit paths, or transfer finders.
+- 📊 **Indian Railways Analytics**: Study network connectivity, distance distributions, station densities per state, and zone coverage.
+- 🤖 **AI / LLM Retrieval-Augmented Generation (RAG)**: Use as a ground-truth dataset for train chatbots, IRCTC assistant apps, and semantic search.
+- 📱 **Mobile & Web Apps**: Integrate offline train timetable lookups and station auto-complete widgets.
+
+---
+
+## 🛠️ Ready-to-Run Scripts
+
+Check out the [`examples/`](./examples) directory for complete executable scripts:
+- [`examples/quickstart.py`](./examples/quickstart.py): Interactive CLI tool to lookup stations, inspect train routes, and search direct trains.
+
+Run it with:
+```bash
+python examples/quickstart.py
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions, corrections, and data updates are warmly welcome!
+If you find missing stations, updated coordinates, or altered train routes:
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b update/station-data`)
+3. Commit your changes (`git commit -m 'Add new station details'`)
+4. Push to the branch (`git push origin update/station-data`)
+5. Open a **Pull Request**
+
+Please read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for details.
+
+---
+
+## 📄 License
+
+This dataset and all associated code examples are released under the [MIT License](./LICENSE). You are free to use, modify, and distribute this data in personal, academic, and commercial projects.
+
+---
+
+⭐ **If you find this dataset helpful, please consider giving this repository a star on GitHub!**

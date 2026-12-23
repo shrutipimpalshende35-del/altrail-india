@@ -1,0 +1,355 @@
+{
+  "counts": {
+    "usable_source_coordinates": 8697,
+    "missing_or_unusable_coordinates": 268,
+    "routable_stations": 7349
+  },
+  "cases": [
+    {
+      "case": "Solapur city fallback",
+      "source": "SUR",
+      "destination": "PUNE",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 8.792,
+      "raw": 1199,
+      "direct": 22,
+      "connecting": 373,
+      "nearby": 60,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 10,
+      "first_trains": [
+        "12026"
+      ],
+      "coverage_notes": [
+        "No mapped city terminals for SUR; searched the selected station individually.",
+        "Nearby expansion stopped after finding suitable alternatives within the closest searched area.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "PUNE",
+      "destination": "CSMT",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 3.532,
+      "raw": 1000,
+      "direct": 19,
+      "connecting": 453,
+      "nearby": 0,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 0,
+      "first_trains": [
+        "12128"
+      ],
+      "coverage_notes": [
+        "Enough exact-station recommendations were found; no nearby expansion was needed."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "JAT",
+      "destination": "BDTS",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 1.512,
+      "raw": 300,
+      "direct": 2,
+      "connecting": 72,
+      "nearby": 4,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 100,
+      "first_trains": [
+        "12472"
+      ],
+      "coverage_notes": [
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "CSMT",
+      "destination": "BBS",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 3.15,
+      "raw": 289,
+      "direct": 1,
+      "connecting": 104,
+      "nearby": 5,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 100,
+      "first_trains": [
+        "12534",
+        "12993"
+      ],
+      "coverage_notes": [
+        "Nearby expansion stopped after finding suitable alternatives within the closest searched area.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "DBRG",
+      "destination": "GHY",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 2.396,
+      "raw": 1007,
+      "direct": 4,
+      "connecting": 211,
+      "nearby": 7,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 10,
+      "first_trains": [
+        "12235"
+      ],
+      "coverage_notes": [
+        "Nearby expansion stopped after finding suitable alternatives within the closest searched area.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "NDLS",
+      "destination": "MAS",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 5.093,
+      "raw": 776,
+      "direct": 3,
+      "connecting": 208,
+      "nearby": 7,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 50,
+      "first_trains": [
+        "12622"
+      ],
+      "coverage_notes": [
+        "Nearby expansion stopped after finding suitable alternatives within the closest searched area.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "SBC",
+      "destination": "MAS",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 3.702,
+      "raw": 1000,
+      "direct": 8,
+      "connecting": 369,
+      "nearby": 0,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 0,
+      "first_trains": [
+        "12028"
+      ],
+      "coverage_notes": [
+        "Enough exact-station recommendations were found; no nearby expansion was needed."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "R",
+      "destination": "DBRG",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 3.353,
+      "raw": 2,
+      "direct": 0,
+      "connecting": 1,
+      "nearby": 1,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 100,
+      "first_trains": [
+        "15611",
+        "12236"
+      ],
+      "coverage_notes": [
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "NGPB",
+      "destination": "CSMT",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 6.837,
+      "raw": 1000,
+      "direct": 0,
+      "connecting": 0,
+      "nearby": 372,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 10,
+      "first_trains": [
+        "12290"
+      ],
+      "coverage_notes": [
+        "Nearby expansion stopped after finding suitable alternatives within the closest searched area.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Regional",
+      "source": "PUNE",
+      "destination": "DBG",
+      "date": "2026-12-23",
+      "max_changes": 1,
+      "seconds": 1.802,
+      "raw": 39,
+      "direct": 1,
+      "connecting": 20,
+      "nearby": 1,
+      "max_discovered_changes": 1,
+      "truncated": true,
+      "radius_km": 100,
+      "first_trains": [
+        "11033"
+      ],
+      "coverage_notes": [
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Higher transfer bound",
+      "source": "PUNE",
+      "destination": "GHY",
+      "date": "2026-12-19",
+      "max_changes": 2,
+      "seconds": 24.298,
+      "raw": 0,
+      "direct": 0,
+      "connecting": 0,
+      "nearby": 0,
+      "max_discovered_changes": null,
+      "truncated": true,
+      "radius_km": 25,
+      "first_trains": [],
+      "coverage_notes": [
+        "Nearby search reached its time limit. Other alternatives may exist.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Programmatic small station",
+      "source": "ABW",
+      "destination": "NGTG",
+      "date": "2026-12-21",
+      "max_changes": 0,
+      "seconds": 0.033,
+      "raw": 16,
+      "direct": 1,
+      "connecting": 0,
+      "nearby": 15,
+      "max_discovered_changes": 0,
+      "truncated": true,
+      "radius_km": 50,
+      "first_trains": [
+        "55794"
+      ],
+      "coverage_notes": [
+        "Nearby expansion stopped after finding suitable alternatives within the closest searched area.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Programmatic small station",
+      "source": "AGB",
+      "destination": "AGZ",
+      "date": "2026-12-21",
+      "max_changes": 0,
+      "seconds": 0.014,
+      "raw": 6,
+      "direct": 1,
+      "connecting": 0,
+      "nearby": 5,
+      "max_discovered_changes": 0,
+      "truncated": true,
+      "radius_km": 10,
+      "first_trains": [
+        "58501"
+      ],
+      "coverage_notes": [
+        "Nearby expansion stopped after finding suitable alternatives within the closest searched area.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Programmatic small station",
+      "source": "AMDI",
+      "destination": "DKU",
+      "date": "2026-12-21",
+      "max_changes": 0,
+      "seconds": 0.086,
+      "raw": 63,
+      "direct": 1,
+      "connecting": 0,
+      "nearby": 62,
+      "max_discovered_changes": 0,
+      "truncated": true,
+      "radius_km": 25,
+      "first_trains": [
+        "58809"
+      ],
+      "coverage_notes": [
+        "Nearby expansion stopped after finding suitable alternatives within the closest searched area.",
+        "Only a bounded selection of nearby stations was checked. Other stations may have suitable journeys."
+      ]
+    },
+    {
+      "case": "Programmatic station without usable coordinates",
+      "source": "ARVI",
+      "destination": "KBGN",
+      "date": "2026-12-21",
+      "max_changes": 0,
+      "seconds": 0.004,
+      "raw": 1,
+      "direct": 1,
+      "connecting": 0,
+      "nearby": 0,
+      "max_discovered_changes": 0,
+      "truncated": false,
+      "radius_km": 0,
+      "first_trains": [
+        "52144"
+      ],
+      "coverage_notes": [
+        "No usable coordinates for ARVI. Geographic alternatives could not be checked.",
+        "No usable coordinates for KBGN. Geographic alternatives could not be checked."
+      ]
+    },
+    {
+      "case": "Programmatic unroutable station",
+      "source": "AMLX",
+      "destination": "PUNE",
+      "date": "2026-12-19",
+      "max_changes": 1,
+      "seconds": 1.61,
+      "raw": 0,
+      "direct": 0,
+      "connecting": 0,
+      "nearby": 0,
+      "max_discovered_changes": null,
+      "truncated": false,
+      "radius_km": 0,
+      "first_trains": [],
+      "coverage_notes": [
+        "No usable coordinates for AMLX. Geographic alternatives could not be checked.",
+        "The selected station or its supported nearby alternatives have no usable passenger boarding or arrival events. Further expansion on the other end cannot form a journey."
+      ]
+    }
+  ]
+}

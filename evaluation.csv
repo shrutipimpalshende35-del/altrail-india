@@ -1,0 +1,33 @@
+scenario,method,expected_feasible,returned_routes,valid_routes,median_ms,reference_rejected_transfer_attempts,top_services,top_fare_paise,top_duration_minutes,top_changes
+Delhi–Mumbai direct,Direct baseline,1,1,1,0.2461,0,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai direct,BFS,1,1,1,0.235,0,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai direct,Dijkstra elapsed,1,1,1,0.2472,0,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai direct,Combined ranking,1,1,1,0.5842,0,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai one transfer,Direct baseline,1,0,0,0.0121,1,,,,
+Delhi–Mumbai one transfer,BFS,1,1,1,0.3494,1,SYN02 → SYN03,85000.0,810.0,1.0
+Delhi–Mumbai one transfer,Dijkstra elapsed,1,1,1,0.3704,1,SYN02 → SYN03,85000.0,810.0,1.0
+Delhi–Mumbai one transfer,Combined ranking,1,1,1,0.7972,1,SYN02 → SYN03,85000.0,810.0,1.0
+Delhi–Mumbai two transfers,Direct baseline,1,0,0,0.0124,1,,,,
+Delhi–Mumbai two transfers,BFS,1,1,1,0.4591,1,SYN02 → SYN05 → SYN06,82000.0,770.0,2.0
+Delhi–Mumbai two transfers,Dijkstra elapsed,1,1,1,0.515,1,SYN02 → SYN05 → SYN06,82000.0,770.0,2.0
+Delhi–Mumbai two transfers,Combined ranking,1,1,1,0.9081,1,SYN02 → SYN05 → SYN06,82000.0,770.0,2.0
+Delhi–Mumbai alternatives,Direct baseline,4,1,1,0.2196,4,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai alternatives,BFS,4,4,4,1.1996,4,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai alternatives,Dijkstra elapsed,4,1,1,0.2644,4,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai alternatives,Combined ranking,4,4,4,1.9187,4,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai cheapest,Direct baseline,4,1,1,0.3099,4,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai cheapest,BFS,4,4,4,1.6899,4,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai cheapest,Dijkstra elapsed,4,1,1,0.3676,4,SYN01,162000.0,720.0,0.0
+Delhi–Mumbai cheapest,Combined ranking,4,4,4,3.3142,4,SYN02 → SYN05 → SYN06,82000.0,770.0,2.0
+Pune–Nagpur overnight,Direct baseline,1,1,1,0.312,0,SYN07,54000.0,450.0,0.0
+Pune–Nagpur overnight,BFS,1,1,1,0.2701,0,SYN07,54000.0,450.0,0.0
+Pune–Nagpur overnight,Dijkstra elapsed,1,1,1,0.2498,0,SYN07,54000.0,450.0,0.0
+Pune–Nagpur overnight,Combined ranking,1,1,1,0.6706,0,SYN07,54000.0,450.0,0.0
+Vadodara invalid connection,Direct baseline,0,0,0,0.0151,1,,,,
+Vadodara invalid connection,BFS,0,0,0,0.0456,1,,,,
+Vadodara invalid connection,Dijkstra elapsed,0,0,0,0.0579,1,,,,
+Vadodara invalid connection,Combined ranking,0,0,0,0.1703,1,,,,
+Madgaon unreachable,Direct baseline,0,0,0,0.0143,7,,,,
+Madgaon unreachable,BFS,0,0,0,0.1084,7,,,,
+Madgaon unreachable,Dijkstra elapsed,0,0,0,0.1523,7,,,,
+Madgaon unreachable,Combined ranking,0,0,0,0.3999,7,,,,

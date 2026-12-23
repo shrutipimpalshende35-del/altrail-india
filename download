@@ -1,0 +1,26 @@
+# Project virtual environment
+/.venv/
+/.nicegui/
+/backups/
+
+# Python and pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Generated SQLite databases and sidecar files
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Third-party snapshot downloaded and versioned by provenance in REAL_DATASET_GUIDE.md
+/data/real_railway/
+/data/nationwide_sources/
